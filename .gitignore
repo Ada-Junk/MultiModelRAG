@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# 运行产生的中间产物
+extracted_images/
+extracted_text.txt
+image_summaries.json
+
+# 文档数据（放入自己的 PDF 后不会被提交）
+*.pdf
+
+# IDE
+.idea/
+.vscode/
